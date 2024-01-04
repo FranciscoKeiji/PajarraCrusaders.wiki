@@ -96,7 +96,7 @@ Hola mundo
 
 Hola planeta
 
->>>>>>> dev;
+\>>>>>>> dev;
 
 Una vez borremos la parte que no queremos conservar, guardamos. Hacemos un $ git add y un $ git merge y ya podríamos hacer el merge sin problemas.
 
